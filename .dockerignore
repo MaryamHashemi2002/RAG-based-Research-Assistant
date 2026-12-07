@@ -1,0 +1,11 @@
+.venv
+.git
+.github
+data
+eval
+tests
+notes.md
+Notes.md
+.env
+__pycache__
+*.pyc

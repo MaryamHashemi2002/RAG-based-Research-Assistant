@@ -8,3 +8,8 @@ qdrant-client
 rank-bm25
 openai
 python-dotenv
+fastapi
+uvicorn[standard]
+httpx
+streamlit
+requests

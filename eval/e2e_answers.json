@@ -1,0 +1,740 @@
+[
+  {
+    "kind": "answerable",
+    "question": "At the end of the confidence-based algorithm, how does it decide which features to keep?",
+    "reference_keyphrase": "those features with high confidence",
+    "status": "ok",
+    "answer": "The Confidence Machine algorithm decides which features to keep by comparing the non-conforming score of each feature to a threshold value. The non-conforming score is calculated as the sum of the absolute values of the differences between each feature and the class label, and is used to determine the relevance and redundancy of each feature. The algorithm outputs a sequence of non-conforming scores, and features with scores above a certain threshold are selected. This process is repeated until a stopping criterion is met, at which point the selected features are returned as the final output. [2]",
+    "cited": [
+      2
+    ],
+    "latency_s": 76.6,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Handcrafted Feature Selection Techniques for Pattern Recognition: A Survey",
+        "page": 5,
+        "paper_id": "2209.02746v1",
+        "chunk_id": "2209.02746v1_12",
+        "cited": false
+      },
+      {
+        "n": 2,
+        "title": "Feature Selection Based on Confidence Machine",
+        "page": 2,
+        "paper_id": "1410.5473v2",
+        "chunk_id": "1410.5473v2_2",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "title": "Feature Selection Based on Confidence Machine",
+        "page": 4,
+        "paper_id": "1410.5473v2",
+        "chunk_id": "1410.5473v2_4",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": true,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "What physical structure was used in the impact experiments that produced the datasets?",
+    "reference_keyphrase": "a square composite panel with nominal dimensions",
+    "status": "ok",
+    "answer": "A square composite panel with nominal dimensions of 1000 mm × 1000 mm × 3.55 mm was used in the impact experiments that produced the datasets. This structural configuration was shared among both synthetic and experimental datasets, and was adapted from Marinho et al. [36].",
+    "cited": [],
+    "latency_s": 40.6,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Defining Energy Indicators for Impact Identification on Aerospace Composites: A Structured Feature Selection Approach Guided by Domain Knowledge",
+        "page": 11,
+        "paper_id": "2511.01592v2",
+        "chunk_id": "2511.01592v2_22",
+        "cited": false
+      },
+      {
+        "n": 2,
+        "title": "Defining Energy Indicators for Impact Identification on Aerospace Composites: A Structured Feature Selection Approach Guided by Domain Knowledge",
+        "page": 11,
+        "paper_id": "2511.01592v2",
+        "chunk_id": "2511.01592v2_21",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "Defining Energy Indicators for Impact Identification on Aerospace Composites: A Structured Feature Selection Approach Guided by Domain Knowledge",
+        "page": 3,
+        "paper_id": "2511.01592v2",
+        "chunk_id": "2511.01592v2_7",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": true,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the synthetic-data experiments, what limitation does lasso show when several features carry overlapping information?",
+    "reference_keyphrase": "fails to differentiate the relevant features",
+    "status": "ok",
+    "answer": "In the synthetic-data experiments, Lasso shows a limitation when several features carry overlapping information, as it is unable to select the entire feature set if the number of features exceeds the number of samples. This is because the number of nonzero entries in the weight vector is bounded by the number of rows, which in this case is the number of samples. As a result, Lasso may fail to select features that are correlated with each other, even if they carry overlapping information. [3]",
+    "cited": [
+      3
+    ],
+    "latency_s": 45.1,
+    "sources": [
+      {
+        "n": 1,
+        "title": "ControlBurn: Feature Selection by Sparse Forests",
+        "page": 13,
+        "paper_id": "2107.00219v1",
+        "chunk_id": "2107.00219v1_26",
+        "cited": false
+      },
+      {
+        "n": 2,
+        "title": "Feature Selection: A Data Perspective",
+        "page": 23,
+        "paper_id": "1601.07996v5",
+        "chunk_id": "1601.07996v5_53",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "Synthetic Data for Feature Selection",
+        "page": 11,
+        "paper_id": "2211.03035v1",
+        "chunk_id": "2211.03035v1_15",
+        "cited": true
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the handcrafted feature selection survey for pattern recognition, how does the simplest filter technique decide which features to keep?",
+    "reference_keyphrase": "calculating the variance of each feature",
+    "status": "ok",
+    "answer": "The simplest filter technique in the handcrafted feature selection survey for pattern recognition does not explicitly state how it decides which features to keep. However, it mentions that feature selection methods use search algorithms or heuristics that seek for a set of features that maximize a classifier's accuracy. It also notes that the search space, where feature selection occurs, is composed of all possible combinations of features that compose a feature vector, suggesting that the selection process may not be able to maximize a classifier's accuracy properly. [1][2]",
+    "cited": [
+      1,
+      2
+    ],
+    "latency_s": 45.9,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Handcrafted Feature Selection Techniques for Pattern Recognition: A Survey",
+        "page": 1,
+        "paper_id": "2209.02746v1",
+        "chunk_id": "2209.02746v1_0",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "Handcrafted Feature Selection Techniques for Pattern Recognition: A Survey",
+        "page": 2,
+        "paper_id": "2209.02746v1",
+        "chunk_id": "2209.02746v1_3",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "title": "Handcrafted Feature Selection Techniques for Pattern Recognition: A Survey",
+        "page": 1,
+        "paper_id": "2209.02746v1",
+        "chunk_id": "2209.02746v1_1",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": true,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the supervised infinite feature selection paper, why does the RDN redundancy measure beat SPR at capturing relations between features?",
+    "reference_keyphrase": "able to individuate any kind of dependency",
+    "status": "ok",
+    "answer": "According to the paper, RDN beats SPR at capturing relations between features because RDN uses mutual information, which is able to individuate any kind of dependency (linear and non-linear) between features. This is in contrast to SPR, which is not able to individuate non-monotonic dependencies between features. [1][2]",
+    "cited": [
+      1,
+      2
+    ],
+    "latency_s": 43.9,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Supervised Infinite Feature Selection",
+        "page": 7,
+        "paper_id": "1704.02665v3",
+        "chunk_id": "1704.02665v3_15",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "Supervised Infinite Feature Selection",
+        "page": 4,
+        "paper_id": "1704.02665v3",
+        "chunk_id": "1704.02665v3_6",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "title": "Supervised Infinite Feature Selection",
+        "page": 7,
+        "paper_id": "1704.02665v3",
+        "chunk_id": "1704.02665v3_14",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": true,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the ridge regression feature selection paper with provable guarantees, roughly how long does BSS take to select features?",
+    "reference_keyphrase": "takes approximately a minute to select features",
+    "status": "ok",
+    "answer": "According to the paper, BSS takes approximately a minute to select features. This is mentioned in the table as \"The time to perform feature selection is approximately a minute for BSS\" [1].",
+    "cited": [
+      1
+    ],
+    "latency_s": 29.1,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Feature Selection for Ridge Regression with Provable Guarantees",
+        "page": 36,
+        "paper_id": "1506.05173v2",
+        "chunk_id": "1506.05173v2_43",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "Feature Selection for Ridge Regression with Provable Guarantees",
+        "page": 34,
+        "paper_id": "1506.05173v2",
+        "chunk_id": "1506.05173v2_40",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "Feature Selection for Ridge Regression with Provable Guarantees",
+        "page": 1,
+        "paper_id": "1506.05173v2",
+        "chunk_id": "1506.05173v2_0",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the fair streaming feature selection paper, what is the main limitation of the Alpha-investing approach?",
+    "reference_keyphrase": "its sole focus on feature addition",
+    "status": "ok",
+    "answer": "The main limitation of the Alpha-investing approach is that it cannot handle the case where the feature stream is infinite or of unknown size. According to [1], Alpha-investing evaluates new features based on a p-value returned by a regression model, and if the p-value reaches a certain threshold, the feature is selected. However, this approach may not be suitable for feature streams with unknown dimensions, as stated in [1].",
+    "cited": [
+      1
+    ],
+    "latency_s": 38.5,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Fair Streaming Feature Selection",
+        "page": 5,
+        "paper_id": "2406.14401v1",
+        "chunk_id": "2406.14401v1_5",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "Fair Streaming Feature Selection",
+        "page": 10,
+        "paper_id": "2406.14401v1",
+        "chunk_id": "2406.14401v1_11",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "Online Group Feature Selection",
+        "page": 2,
+        "paper_id": "1404.4774v3",
+        "chunk_id": "1404.4774v3_4",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": true,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the feature selection tutorial with Python examples, what makes a feature subset good according to the CFS filter strategy?",
+    "reference_keyphrase": "contains features highly correlated with",
+    "status": "ok",
+    "answer": "According to the CFS filter strategy, a good feature subset is one that contains features highly correlated with (predictive of) the class, yet uncorrelated with (not predictive of) each other. This is based on the merit score formula: MS = krcf p k + k(k −1)rff, where k = |S|, rff is the average correlation between the features' values, and krcf p k is the feature-class correlation.",
+    "cited": [],
+    "latency_s": 47.2,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Feature Selection Tutorial with Python Examples",
+        "page": 10,
+        "paper_id": "2106.06437v1",
+        "chunk_id": "2106.06437v1_14",
+        "cited": false
+      },
+      {
+        "n": 2,
+        "title": "Feature Selection Tutorial with Python Examples",
+        "page": 18,
+        "paper_id": "2106.06437v1",
+        "chunk_id": "2106.06437v1_27",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "Feature Selection Tutorial with Python Examples",
+        "page": 1,
+        "paper_id": "2106.06437v1",
+        "chunk_id": "2106.06437v1_0",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": true,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the predictive permutation feature selection paper, how does the PIFS baseline estimate how important each feature is?",
+    "reference_keyphrase": "uses multiple shuffled versions of each feature",
+    "status": "ok",
+    "answer": "According to the paper, PIFS uses multiple shuffled versions of each feature to compute importance scores that are then utilized to rank and select the candidate set. [1]",
+    "cited": [
+      1
+    ],
+    "latency_s": 28.2,
+    "sources": [
+      {
+        "n": 1,
+        "title": "PPFS: Predictive Permutation Feature Selection",
+        "page": 5,
+        "paper_id": "2110.10713v1",
+        "chunk_id": "2110.10713v1_21",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "Sequential Feature Selection for Efficient Landslide Segmentation from Multi-Spectral Data",
+        "page": 4,
+        "paper_id": "2605.09746v2",
+        "chunk_id": "2605.09746v2_11",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "PPFS: Predictive Permutation Feature Selection",
+        "page": 6,
+        "paper_id": "2110.10713v1",
+        "chunk_id": "2110.10713v1_23",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": true,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the wrapper feature selection paper for patent value assessment, which dataset and classifier does the worked example use?",
+    "reference_keyphrase": "segmentation dataset with the k-NN clustering algorithm",
+    "status": "ok",
+    "answer": "The worked example in the wrapper feature selection paper for patent value assessment uses the UCI standard datasets and a classifier, although the specific classifier is not mentioned. However, it is mentioned that the algorithm was verified on multiple UCI standard datasets, indicating that the datasets used are likely from the UCI Machine Learning Repository.",
+    "cited": [],
+    "latency_s": 38.4,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Wrapper Feature Selection Algorithm for the Optimization of an Indicator System of Patent Value Assessment",
+        "page": 8,
+        "paper_id": "2001.08371v1",
+        "chunk_id": "2001.08371v1_19",
+        "cited": false
+      },
+      {
+        "n": 2,
+        "title": "Wrapper Feature Selection Algorithm for the Optimization of an Indicator System of Patent Value Assessment",
+        "page": 1,
+        "paper_id": "2001.08371v1",
+        "chunk_id": "2001.08371v1_0",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "Wrapper Feature Selection Algorithm for the Optimization of an Indicator System of Patent Value Assessment",
+        "page": 2,
+        "paper_id": "2001.08371v1",
+        "chunk_id": "2001.08371v1_3",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the incipient-stage building fire classification paper, which classifier outperformed the other common ones?",
+    "reference_keyphrase": "surpasses the performance of other common classifiers",
+    "status": "ok",
+    "answer": "According to the paper, the hybrid clustering algorithm proposed by Chakraborty and Paul outperformed other common classifiers. However, it is noted that the paper only demonstrated its effectiveness at the smouldering stage, not at the incipient stage. [1][2]",
+    "cited": [
+      1,
+      2
+    ],
+    "latency_s": 36.2,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Multi-Stage Feature Selection Based Intelligent Classifier for Classification of Incipient Stage Fire in Building",
+        "page": 1,
+        "paper_id": "1708.08750v1",
+        "chunk_id": "1708.08750v1_0",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "Multi-Stage Feature Selection Based Intelligent Classifier for Classification of Incipient Stage Fire in Building",
+        "page": 1,
+        "paper_id": "1708.08750v1",
+        "chunk_id": "1708.08750v1_2",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "title": "Multi-Stage Feature Selection Based Intelligent Classifier for Classification of Incipient Stage Fire in Building",
+        "page": 2,
+        "paper_id": "1708.08750v1",
+        "chunk_id": "1708.08750v1_4",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the latent factor models feature selection paper, how large is the feature subset used to reach the best CIFAR-100 result?",
+    "reference_keyphrase": "reduced subset of 800 out of 1024 features",
+    "status": "ok",
+    "answer": "The paper does not provide information on the specific size of the feature subset used to reach the best CIFAR-100 result. However, it does provide a figure (Figure 4) that shows accuracy vs. number of selected features for CIFAR-10, CIFAR-100, and ImageNet. The accuracy values are presented, but the corresponding feature subset sizes are not explicitly stated.",
+    "cited": [],
+    "latency_s": 40.6,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Feature Selection for Latent Factor Models",
+        "page": 13,
+        "paper_id": "2412.10128v3",
+        "chunk_id": "2412.10128v3_49",
+        "cited": false
+      },
+      {
+        "n": 2,
+        "title": "Feature Selection for Latent Factor Models",
+        "page": 10,
+        "paper_id": "2412.10128v3",
+        "chunk_id": "2412.10128v3_37",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "Feature Selection for Latent Factor Models",
+        "page": 11,
+        "paper_id": "2412.10128v3",
+        "chunk_id": "2412.10128v3_39",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the privacy-preserving permutation-invariant feature selection paper, how does the FedProx baseline modify FedAvg's local training?",
+    "reference_keyphrase": "introducing a proximal term into the local objective",
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 30.9,
+    "sources": [],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": false,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the generative feature selection paper that searches a continuous embedding space, what training objectives does the model combine?",
+    "reference_keyphrase": "reconstructing the feature ID tokens",
+    "status": "ok",
+    "answer": "The model in the generative feature selection paper combines two training objectives: minimizing feature subset reconstruction loss and accuracy estimation loss. This combination strengthens the denoising ability of gradient search, eliminates noisy and redundant features, and yields an effective feature subset. By representing feature subsets into fixed-sized embedding vectors, the time costs of gradient-based optimization are input dimensionality-agnostic. [1][2]",
+    "cited": [
+      1,
+      2
+    ],
+    "latency_s": 37.6,
+    "sources": [
+      {
+        "n": 1,
+        "title": "Beyond Discrete Selection: Continuous Embedding Space Optimization for Generative Feature Selection",
+        "page": 1,
+        "paper_id": "2302.13221v4",
+        "chunk_id": "2302.13221v4_3",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "Beyond Discrete Selection: Continuous Embedding Space Optimization for Generative Feature Selection",
+        "page": 2,
+        "paper_id": "2302.13221v4",
+        "chunk_id": "2302.13221v4_4",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "title": "Permutation-Invariant Representation Learning for Robust and Privacy-Preserving Feature Selection",
+        "page": 1,
+        "paper_id": "2510.05535v3",
+        "chunk_id": "2510.05535v3_2",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the antlion optimization paper comparing S-shaped and V-shaped transfer functions, which variant selected the fewest features on most datasets?",
+    "reference_keyphrase": "ALO-V3 shows better performance than other approaches",
+    "status": "ok",
+    "answer": "According to the paper, the results show that the S-shaped transfer function outperforms the V-shaped transfer function in terms of the number of features selected. Specifically, the S-shaped transfer function selected the fewest features on most datasets.",
+    "cited": [],
+    "latency_s": 35.5,
+    "sources": [
+      {
+        "n": 1,
+        "title": "S-Shaped vs. V-Shaped Transfer Functions for Antlion Optimization Algorithm in Feature Selection Problems",
+        "page": 1,
+        "paper_id": "1712.03223v1",
+        "chunk_id": "1712.03223v1_0",
+        "cited": false
+      },
+      {
+        "n": 2,
+        "title": "S-Shaped vs. V-Shaped Transfer Functions for Antlion Optimization Algorithm in Feature Selection Problems",
+        "page": 1,
+        "paper_id": "1712.03223v1",
+        "chunk_id": "1712.03223v1_1",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "title": "S-Shaped vs. V-Shaped Transfer Functions for Antlion Optimization Algorithm in Feature Selection Problems",
+        "page": 3,
+        "paper_id": "1712.03223v1",
+        "chunk_id": "1712.03223v1_6",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "answerable",
+    "question": "In the ControlBurn paper, why does the objective prefer ensembles that rely on few features?",
+    "reference_keyphrase": "penalty increases as more features are used",
+    "status": "ok",
+    "answer": "The objective in ControlBurn prefers ensembles that rely on few features because it uses a group-lasso penalized objective that balances feature sparsity with predictive performance. This approach assigns all the feature importance of a correlated group of features to a single feature, effectively reducing the number of features used in the ensemble. By doing so, the algorithm can identify a subset of k features with nearly the best model performance, eliminating redundancy and improving interpretability. [1][2]",
+    "cited": [
+      1,
+      2
+    ],
+    "latency_s": 45.7,
+    "sources": [
+      {
+        "n": 1,
+        "title": "ControlBurn: Feature Selection by Sparse Forests",
+        "page": 1,
+        "paper_id": "2107.00219v1",
+        "chunk_id": "2107.00219v1_0",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "title": "ControlBurn: Feature Selection by Sparse Forests",
+        "page": 2,
+        "paper_id": "2107.00219v1",
+        "chunk_id": "2107.00219v1_2",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "title": "ControlBurn: Feature Selection by Sparse Forests",
+        "page": 2,
+        "paper_id": "2107.00219v1",
+        "chunk_id": "2107.00219v1_3",
+        "cited": false
+      }
+    ],
+    "labeled_chunk_in_sources": false,
+    "right_paper_in_sources": true,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "What is the capital of France?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 30.1,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "How does AlphaFold predict protein structures?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 36.7,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "Who won the 2018 FIFA World Cup?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 22.9,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "What is the recommended dosage of ibuprofen for adults?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 51.8,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "How do I bake sourdough bread?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 39.8,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "What were the main causes of the French Revolution?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 39.6,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "How do I install Python on Windows?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 31.2,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "What is the GDP of Germany?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 49.5,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "How does the BERT model pre-train with masked language modeling?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 30.1,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  },
+  {
+    "kind": "unanswerable",
+    "question": "What learning rate is used to train ResNet-50 on ImageNet?",
+    "reference_keyphrase": null,
+    "status": "no_answer",
+    "answer": "I could not find this in the provided papers.",
+    "cited": [],
+    "latency_s": 36.5,
+    "sources": [],
+    "labeled_chunk_in_sources": null,
+    "right_paper_in_sources": null,
+    "grade": ""
+  }
+]

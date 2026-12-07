@@ -1,3 +1,5 @@
+import os
+
 NO_ANSWER = "I could not find this in the provided papers."
 
 SYSTEM_PROMPT = f"""You answer questions about research papers using ONLY the numbered sources provided.
@@ -7,7 +9,7 @@ Rules:
 - Cite the sources you used by number in square brackets, like [1] or [2][3].
 - Write one short paragraph of 2 to 4 sentences. Do not list the sources and do not copy them word for word."""
 
-MAX_CHARS = 1000  # per source, keeps the whole prompt inside the model's context window
+MAX_CHARS = int(os.getenv("RAG_MAX_CHARS", "1000"))  # per source; env var lets the evaluation test other values
 
 
 def format_sources(chunks, max_chars=MAX_CHARS):
